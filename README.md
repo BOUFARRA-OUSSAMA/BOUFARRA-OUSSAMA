@@ -1,22 +1,92 @@
-# 💫 About Me:
-I'm a Computer & Network Engineer (MIAGE) with 3+ years of backend development experience and more than 5 years in networking and system administration. I've built full-stack applications with Java Spring Boot, Laravel, and Angular, deployed cloud solutions on DigitalOcean ☁️, and integrated AI chatbots via n8n workflows 🤖. I'm passionate about combining AI with secure, scalable solutions 🔐.
+# Hi, I'm Oussama Boufarra
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/oussama-boufarra/) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Mr_Boufarra) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:boufarra.oussama@gmail.com) 
+  **Software Engineer** · Backend, AI / RAG & Cloud Infrastructure
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD) ![Splunk](https://img.shields.io/badge/splunk-%23000000.svg?style=for-the-badge&logo=splunk&logoColor=white)
+  I'm a Computer & Network Engineer (MIAGE) building scalable backend systems, full-stack web apps, and practical
+    AI & RAG architectures. Backed by **5+ years in networking and system administration**, I focus on clean APIs,
+    secure cloud deployments, and maintainable engineering.
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=BOUFARRA-OUSSAMA&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=BOUFARRA-OUSSAMA&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=BOUFARRA-OUSSAMA&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](htt
+    ps://linkedin.com/in/oussama-boufarra/)
+    [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Mr_Boufarr
+    a)
+    [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:boufa
+    rra.oussama@gmail.com)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=BOUFARRA-OUSSAMA&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+  ---
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=BOUFARRA-OUSSAMA&limit=5&theme=dark&combine_all_yearly_contributions=true)
+  ### What I Work On
 
----
-[![](https://visitcount.itsvg.in/api?id=BOUFARRA-OUSSAMA&icon=0&color=0)](https://visitcount.itsvg.in)
+  - **AI, RAG & Agentic Tooling:** Building RAG pipelines, semantic & hybrid search (`pgvector`, ChromaDB,
+    embeddings), LLM evaluation workflows, **Model Context Protocol (MCP)** servers, and **n8n** automations.
+    - **Backend & Distributed Systems:** Designing APIs, ETL pipelines, and microservices with **Kotlin**, **Java
+    (Spring Boot, Ktor)**, **Go (Gin)**, and **PHP (Laravel)**.
+    - **Full-Stack Web:** Shipping modern web applications with **TypeScript**, **Angular**, **React**, **Next.js**,
+    and **Node.js**.
+    - **Cloud, Networking & DevOps:** Running containerized workloads with **Docker**, **Kubernetes**, **Helm**,
+    **Linux**, and **Nginx** across **Azure**, **Google Cloud**, and **DigitalOcean**, with **OAuth2 / OIDC /
+    Keycloak** security.
+
+    ---
+
+    ### Tech Stack
+
+    **Languages**
+    ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+    ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+    ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+    ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+    ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+    ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+    ![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white)
+
+    **Backend & Web Frameworks**
+    ![Spring
+    Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+    ![Ktor](https://img.shields.io/badge/Ktor-087CFA?style=for-the-badge&logo=ktor&logoColor=white)
+    ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+    ![Gin](https://img.shields.io/badge/Gin-008ECF?style=for-the-badge&logo=gin&logoColor=white)
+    ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+    ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+    ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+    ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+
+    **AI, RAG & Automation**
+    ![RAG](https://img.shields.io/badge/RAG_%26_Embeddings-1F2937?style=for-the-badge)
+    ![MCP](https://img.shields.io/badge/MCP-111827?style=for-the-badge)
+    ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+    ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=for-the-badge)
+    ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+
+    **Databases & Caching**
+    ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+    ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+    ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+    ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+    **Cloud, DevOps & Security**
+    ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+    ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+    ![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
+    ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+    ![Google
+    Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+    ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=
+    white)
+    ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+    ![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white)
+    ![Semgrep](https://img.shields.io/badge/Semgrep-2ACBA8?style=for-the-badge&logo=semgrep&logoColor=white)
+    ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white)
+
+    ---
+
+  ### GitHub Stats
+
+  <p align="left">
+      <img height="165"
+      src="https://github-readme-stats.vercel.app/api?username=BOUFARRA-OUSSAMA&show_icons=true&theme=tokyonight&hide
+      _border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+      <img height="165"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=BOUFARRA-OUSSAMA&layout=compact&theme=tokyo
+      night&hide_border=true&include_all_commits=true&count_private=true" alt="Top Languages" />
+    </p>
